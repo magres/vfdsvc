@@ -15,7 +15,7 @@
 
 | Состояние | Детали |
 | --- | --- |
-| Проверено на железе | Tanix TX92 (Amlogic S912, Android 9, прошивка slimBOXtv) |
+| Проверено на железе | Tanix TX92 и Nexbox A95X A2 (Amlogic S912, Android 9, прошивка slimBOXtv) |
 | Другие приставки | Часто достаточно своего конфига: готовая таблица драйверов поддерживает контроллеры FD628 / FD620 / TM1618 — см. [docs/porting.md](docs/porting.md) |
 
 ## Что делает демон
@@ -187,6 +187,13 @@ Install. Не помогло — используйте `.bat`-маршрут с
 [vfd-configurations](https://github.com/arthur-liberman/vfd-configurations) +
 блок vfdsvc-опций. Пошаговая инструкция (поиск пинов, проволочная отладка,
 частые грабли) — в [docs/porting.md](docs/porting.md).
+
+Готовые конфиги, которые едут в поставке:
+
+| Файл | Приставка |
+| --- | --- |
+| [`conf/tx92-vfd.conf`](conf/tx92-vfd.conf) | Tanix TX92 (Amlogic S912) |
+| [`conf/a95x-a2-vfd.conf`](conf/a95x-a2-vfd.conf) | Nexbox A95X A2 (Amlogic S912) |
 
 ## Универсальность и ограничения
 

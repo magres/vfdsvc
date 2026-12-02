@@ -25,7 +25,8 @@ rm -f /system/etc/vfdsvc.conf
 rm -f /system/etc/init/vfdsvc.rc
 
 # release exported pins (harmless if absent)
-for pin in 476 477 454; do
+# TX92 set (upstream) + A95X A2 set (periphs 67/68/69 -> sysfs 468/469/470)
+for pin in 476 477 454 468 469 470; do
 	echo "$pin" > /sys/class/gpio/unexport 2>/dev/null || true
 done
 
